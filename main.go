@@ -6,7 +6,7 @@ import (
 	"os"
 
 	"github.com/goushalk/lazyhex/internal/reader"
-	// "github.com/goushalk/lazyhex/internal/renderer"
+	"github.com/goushalk/lazyhex/internal/renderer"
 )
 
 func main() {
@@ -20,15 +20,5 @@ func main() {
 		os.Exit(1)
 	}
 
-	count := 0
-
-	for i := 0; i > len(data); i += 16 {
-		count += 16
-	}
-
-	fmt.Println(len(data))
-	fmt.Println(count)
-	// Offset := renderer.Offset(data)
-	// fmt.Println(Offset)
-
+	renderer.Renderer(data)
 }
