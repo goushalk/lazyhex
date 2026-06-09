@@ -29,3 +29,10 @@ go.sum
 
 # Windows specific files
 Thumbs.db
+
+#Images
+*.jpg
+*.png
+*.JPEG
+*.jpeg
+
