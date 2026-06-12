@@ -32,7 +32,7 @@ func AsciiFormater(hexdata []byte) string {
 	var asciiString string
 	for _, b := range hexdata {
 		if b < 32 || b > 126 {
-			asciiString += "." // TODO: need to use strings.Builder
+			asciiString += "." //future :  TODO: need to use strings.Builder
 		} else {
 			asciiString += string(b)
 		}
